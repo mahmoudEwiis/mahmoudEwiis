@@ -1,6 +1,6 @@
 # Hi there, I'm Mahmoud Ewis <img src="wave.gif" width="30px">
 
-### Front-End Developer (Angular | React.js) · Giza, Egypt 🇪🇬
+### Front-End Developer (Angular | React.js) · Giza, Egypt
 
 Front-End Developer with **4+ years of experience** building and maintaining responsive, high-performance web applications. I love turning UI/UX designs into clean, maintainable code, building reusable components, and working closely with backend and design teams to ship high-quality products.
 
@@ -9,7 +9,7 @@ Front-End Developer with **4+ years of experience** building and maintaining res
 ![GitHub followers](https://img.shields.io/github/followers/mahmoudEwiis?style=social)
 ![Profile views](https://komarev.com/ghpvc/?username=mahmoudEwiis&color=brightgreen&style=flat)
 
-## 👨‍💻 About me
+## About me
 
 - 💼 Currently working as a **Front-End Developer at World of Systems and Software**, building scalable Angular apps with clean architecture.
 - ⚡ I care about performance, reusable UI components, and great user experience.
@@ -19,7 +19,7 @@ Front-End Developer with **4+ years of experience** building and maintaining res
 - 📜 [Meta Front-End Developer Specialization](https://www.coursera.org/account/accomplishments/specialization/certificate/TQ5Y44U67FWW)
 - 💬 Ask me about **Angular**, **React**, and front-end architecture.
 
-## 🛠️ Tech stack
+## Tech stack
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="36" title="HTML5" />&nbsp;
@@ -39,7 +39,7 @@ Front-End Developer with **4+ years of experience** building and maintaining res
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="36" title="npm" />
 </p>
 
-## 💼 Experience
+## Experience
 
 | Role | Company | Period |
 |------|---------|--------|
@@ -50,17 +50,7 @@ Front-End Developer with **4+ years of experience** building and maintaining res
 | Front-End Developer | MG Future Stock | Apr 2021 – Jan 2022 |
 | Front-End Developer Intern | Yat | Nov 2020 – Feb 2021 |
 
-## 🚀 Featured projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [React E-Commerce + Admin Dashboard](https://github.com/mahmoudEwiis/React-ecommerce) | Full e-commerce app with JWT auth, cart & wishlist, filtering/sorting, product zoom, and an admin dashboard for products, categories and users. | React, React Router, Context API, Axios, Framer Motion |
-| [Angular E-Commerce](https://github.com/mahmoudEwiis/Ecommerce) | Lazy-loaded modular store with JWT + refresh tokens, infinite scroll, skeleton loading, filtering, cart & wishlist. | Angular, TypeScript, RxJS, Bootstrap |
-| [Cinema](https://movie-3f754.web.app/) | Movie app powered by the TMDB API with YouTube trailers and auth-protected details. | Angular, Firebase, TypeScript |
-| [Bai3a](https://bai3a.vercel.app/) | Multi-language shoe store with animated routing and a persisted language choice. | Angular, ngx-translate, Bootstrap |
-| [Trackid](https://trackids.herokuapp.com/) | Fast, fully responsive landing page with an RTL theme and smooth transitions. | Angular, Sass, Bootstrap |
-
-## 📈 GitHub stats
+## GitHub stats
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahmoudEwiis&show_icons=true&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="mahmoudEwiis's GitHub stats" />
